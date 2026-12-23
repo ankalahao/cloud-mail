@@ -16,9 +16,6 @@ database_id = "5d7e2c0b-c6c4-4a76-87c4-a9c011788890"
 binding = "kv"
 id = "5a1cde7089594d3797e125606aa8f1d7"
 
-[[send_email]]
-name = "forward"
-
 [ai]
 binding = "ai"
 
@@ -26,18 +23,10 @@ binding = "ai"
 binding = "assets"
 directory = "./dist"
 not_found_handling = "single-page-application"
-run_worker_first = [ "/api/*", "/oss/*", "/static/*", "/attachments/*", "/proxy", "/realtime" ]
+run_worker_first = true
 
 [triggers]
-crons = ["0 * * * *"]
-
-[[durable_objects.bindings]]
-name = "ws"
-class_name = "MailHub"
-
-[[migrations]]
-tag = "v1"
-new_sqlite_classes = ["MailHub"]
+crons = ["*/30 * * * *", "0 16 * * *"]
 
 [[routes]]
 pattern = "mail.newplace.eu.cc"
