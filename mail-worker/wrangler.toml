@@ -1,4 +1,4 @@
-name = "cloud-mail-newplace"
+name = "cloud-mail-ankalaai"
 main = "src/index.js"
 compatibility_date = "2025-06-04"
 keep_vars = true
@@ -9,12 +9,12 @@ enabled = true
 
 [[d1_databases]]
 binding = "db"
-database_name = "cloud-mail-db"
-database_id = "5d7e2c0b-c6c4-4a76-87c4-a9c011788890"
+database_name = "cloud-mail-ankalaai-db"
+database_id = "dd6aa703-1e87-42bc-8558-40a759857a14"
 
 [[kv_namespaces]]
 binding = "kv"
-id = "5a1cde7089594d3797e125606aa8f1d7"
+id = "aa5a649f32ca4a88b250b73e410f32e8"
 
 [ai]
 binding = "ai"
@@ -29,13 +29,12 @@ run_worker_first = true
 crons = ["*/30 * * * *", "0 16 * * *"]
 
 [[routes]]
-pattern = "mail.newplace.eu.cc"
+pattern = "mail.ankalaai.com"
 custom_domain = true
 
 [vars]
-domain = ["newplace.eu.cc"]
-admin = "admin@newplace.eu.cc"
+domain = ["ankalaai.com"]
+admin = "admin@ankalaai.com"
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
-
