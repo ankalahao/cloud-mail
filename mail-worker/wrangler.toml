@@ -25,9 +25,6 @@ directory = "./dist"
 not_found_handling = "single-page-application"
 run_worker_first = true
 
-[triggers]
-crons = ["*/30 * * * *", "0 16 * * *"]
-
 [[routes]]
 pattern = "mail.ankalaai.com"
 custom_domain = true
@@ -38,7 +35,3 @@ admin = "admin@ankalaai.com"
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
-# trigger cloud-mail-ankalaai deployment
-# retry deployment trigger
-# production deployment
-# build trigger 2
