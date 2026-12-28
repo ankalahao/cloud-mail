@@ -41,3 +41,4 @@ command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run bu
 # trigger cloud-mail-ankalaai deployment
 # retry deployment trigger
 # production deployment
+# build trigger 2
